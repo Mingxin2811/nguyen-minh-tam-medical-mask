@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+:root{
+    --color-one: #103178;
+    --color-two: #FFC800;
+    --color-three: #F0F2F5;
+    --color-text: #5B72B0;
+
+    --font-1: "Inria Serif", serif;
+}
+body{
+    font-family: var(--font-1);
+}
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+*{
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+@media (max-width: 1200px) {
+    .container{
+        max-width: 1000px;
+    }
+    
+}
+@media (max-width: 990px) {
+    .container{
+        max-width: 720px;
+    }
+    
+}
+@media (max-width: 762px) {
+    .container{
+        max-width: 540px;
+    }
+    
+}
+@media (max-width: 650px) {
+    .container{
+        max-width: 100%;
+    }
+    
+}
